@@ -4,7 +4,7 @@ The magic of the Interactive Wall is in its simple yet captivating design. Here'
 #### 1. Painting Behind the Animals:
 We use special Bare Conductive Electric Paint behind each animal illustration on the banner.
 This paint acts as a touch-sensitive surface.
-####2. Creating Touch Zones:
+#### 2. Creating Touch Zones:
 The painted areas become touch-sensitive zones. When you touch an animal, you're actually completing a circuit through the paint.
 ## Connection to the Microcontroller
 #### 1. Wiring Behind the Panel:
