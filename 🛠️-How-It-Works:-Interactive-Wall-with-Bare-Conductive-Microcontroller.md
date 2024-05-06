@@ -11,18 +11,18 @@ The Interactive Wall harnesses the power of the Bare Conductive Touch Board to c
 * Leftover Wood: Some leftover wood so we can make a little case for the microcontroller
 
 ## Assembly Process
-###  1. Preparing the Banner:
+####  1. Preparing the Banner:
 Apply Bare Conductive Electric Paint to specific areas behind each animal illustration on the banner.
 Ensure the paint creates a conductive path that can detect touch.
-### 2. Connecting the Components:
+#### 2. Connecting the Components:
 Drill screws through the paint untill the screws go out the back.
 Attach wires to the screws on the back of the wooden panel.
 Connect these wires to the screws that are connected to the touch-sensitive inputs on the Bare Conductive Touch Board.*
-### 3. Programming the Microcontroller:
+#### 3. Programming the Microcontroller:
 Upload a custom program to the Touch Board that maps each touch-sensitive area to a specific animal sound.
 Configure the board to trigger sound playback when touch is detected.
 When looking on the website of Bare Conductive, you'll find plenty of examples that will get you on your way.
-### 4. Integration and Testing:
+#### 4. Integration and Testing:
 Mount the banner onto the wooden panel with the tape, ensuring the painted areas align with the touch-sensitive inputs.
 Power up the system and test each touch area to verify sound playback.
 
@@ -30,10 +30,10 @@ Power up the system and test each touch area to verify sound playback.
 *You can choose how to make the holder. We made a little case out of 3 pieces of wood, drilled screws into them in an order so we can place the touch sensors of the conductive board on the screws. 
 
 ## Interaction Flow
-### 1. User Interaction:
+#### 1. User Interaction:
 When a user touches an animal illustration on the banner, their touch completes a circuit through the conductive paint.
 This change in conductivity is detected by the Bare Conductive Touch Board.
-### 2. Sound Playback:
+#### 2. Sound Playback:
 Upon detecting touch, the Touch Board triggers the playback of a corresponding animal sound through integrated speakers.
 
 ## Key Features and Benefits
